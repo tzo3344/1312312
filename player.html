@@ -1,0 +1,88 @@
+<script>
+        // 你的去广告清洗接口
+        var proxyApi = "https://www.988caobi.com/proxy.php?url=";
+
+        function getQueryString(name) {
+            var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+            var r = window.location.search.substr(1).match(reg);
+            if (r != null) return decodeURIComponent(r[2]); return null;
+        }
+
+        // 隐藏加载层
+        function hideLoading() {
+            var mask = document.getElementById('state-mask'); // 注意这里ID要对应HTML里的ID
+            if (mask) {
+                mask.style.opacity = '0';
+                setTimeout(() => { mask.style.visibility = 'hidden'; }, 300);
+            }
+        }
+        
+        // iOS 点击触发
+        function handleMaskClick() {
+             if (typeof iosVideo !== 'undefined' && iosVideo) { iosVideo.play(); }
+             else if (typeof dp !== 'undefined' && dp) { dp.play(); }
+        }
+
+        var rawUrl = getQueryString("url");
+
+        if (rawUrl) {
+            var finalUrl = "";
+
+            // ★★★ 核心智能判断 ★★★
+            // 1. 如果传入的地址里已经包含了 "proxy.php"，说明已经是清洗过的，直接用！
+            if (rawUrl.indexOf('proxy.php') > -1) {
+                finalUrl = rawUrl;
+            } 
+            // 2. 如果没有包含，说明是原始地址，或者是 API 里的相对路径，加上代理前缀
+            else {
+                finalUrl = proxyApi + rawUrl;
+            }
+
+            console.log("最终播放地址:", finalUrl);
+
+            // ... (下面接之前的 DPlayer 初始化代码，不用动) ...
+            // 记得把下面代码里的 url: finalUrl 确保没写错
+            
+            // 为了方便你，我把初始化部分简写在这里，你保留原来的即可，只要确保 url 变量用的是 finalUrl
+            var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+            if (isIOS) {
+                 document.getElementById('player-container').innerHTML = `
+                    <video id="ios-video" src="${finalUrl}" 
+                           playsinline webkit-playsinline controls preload="auto">
+                    </video>`;
+                 // ... iOS 监听代码 ...
+                 var v = document.getElementById('ios-video');
+                 v.addEventListener('loadedmetadata', () => { hideMask(); v.play(); });
+                 v.addEventListener('play', hideMask);
+                 window.iosVideo = v;
+            } else {
+                 var dp = new DPlayer({
+                    container: document.getElementById('player-container'),
+                    autoplay: true,
+                    lang: 'zh-cn',
+                    theme: '#d900ff',
+                    video: {
+                        url: finalUrl, // 使用智能判断后的地址
+                        type: 'customHls',
+                        customType: {
+                            customHls: function (video, player) {
+                                if (Hls.isSupported()) {
+                                    var hls = new Hls();
+                                    hls.loadSource(video.src);
+                                    hls.attachMedia(video);
+                                    hls.on(Hls.Events.MANIFEST_PARSED, function() { hideMask(); });
+                                }
+                            }
+                        }
+                    }
+                });
+                // ... 注入按钮代码 ...
+                // ... 监听代码 ...
+                dp.on('canplay', hideMask);
+                dp.on('playing', hideMask);
+            }
+
+        } else {
+            document.getElementById('status-tip').innerText = "未指定视频源";
+        }
+    </script>

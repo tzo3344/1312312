@@ -1,0 +1,35 @@
+[2026-02-07 00:09:08] UID:196564 | 组ID:2 | 类型:live_vip | 错误:设备组不存在 | 原始返回:{"code":100,"message":"设备组不存在","data":[]}
+[2026-02-07 00:18:22] UID:196622 | 组ID:2 | 类型:live_vip | 错误:设备组不存在 | 原始返回:{"code":100,"message":"设备组不存在","data":[]}
+[2026-02-07 00:18:52] UID:196622 | 组ID:2 | 类型:live_vip | 错误:设备组不存在 | 原始返回:{"code":100,"message":"设备组不存在","data":[]}
+[2026-02-07 00:24:01] UID:196658 | 组ID:1 | 类型:video_vip | 错误:Unknown Error | 原始返回:null
+[2026-02-07 00:24:39] UID:196658 | 组ID:6 | 类型:video_vip | 错误:Unknown Error | 原始返回:null
+[2026-02-08 06:14:26] UID:199549 | 组ID:1 | 类型:live_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:26] UID:199549 | 组ID:1 | 类型:video_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:36] UID:199549 | 组ID:3 | 类型:live_vip | 错误:Unknown Error | 原始返回:null
+[2026-02-08 06:14:44] UID:199549 | 组ID:3 | 类型:video_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:51] UID:199549 | 组ID:4 | 类型:live_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:52] UID:199549 | 组ID:4 | 类型:video_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:52] UID:199549 | 组ID:5 | 类型:live_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:57] UID:199549 | 组ID:5 | 类型:video_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:14:58] UID:199549 | 组ID:6 | 类型:live_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-08 06:15:03] UID:199549 | 组ID:6 | 类型:video_vip | 错误:VIP等级错误，只支持 day/week/month/quarter | 原始返回:{"code":100,"message":"VIP等级错误，只支持 day\/week\/month\/quarter","data":[]}
+[2026-02-12 01:49:20] UID:191569 | 组ID:1 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:26] UID:191569 | 组ID:1 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:26] UID:191569 | 组ID:3 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:26] UID:191569 | 组ID:3 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:31] UID:191569 | 组ID:4 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:31] UID:191569 | 组ID:4 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:37] UID:191569 | 组ID:5 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:37] UID:191569 | 组ID:5 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:37] UID:191569 | 组ID:6 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 01:49:38] UID:191569 | 组ID:6 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:31:50] UID:191569 | 组ID:1 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:31:51] UID:191569 | 组ID:1 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:31:56] UID:191569 | 组ID:3 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:04] UID:191569 | 组ID:3 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:04] UID:191569 | 组ID:4 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:04] UID:191569 | 组ID:4 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:12] UID:191569 | 组ID:5 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:17] UID:191569 | 组ID:5 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:25] UID:191569 | 组ID:6 | 类型:live_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}
+[2026-02-12 13:32:35] UID:191569 | 组ID:6 | 类型:video_vip | 错误:该用户不属于您的渠道 | 原始返回:{"code":100,"message":"该用户不属于您的渠道","data":[]}

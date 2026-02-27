@@ -1,0 +1,249 @@
+[2026-02-07 00:30:18] STEP 1: 用户(56) 发起支付, 订单号=202602070030184888, 金额=80, 等级=day
+[2026-02-07 00:30:18] STEP 2: 生成网关链接, NotifyUrl=https://www.988caobi.com/epay_notify.php
+[2026-02-07 00:31:14] STEP 1: 用户(56) 发起支付, 订单号=202602070031148421, 金额=80, 等级=day
+[2026-02-07 00:31:14] STEP 2: 生成网关链接, NotifyUrl=https://www.988caobi.com/epay_notify.php
+[2026-02-07 00:40:09] STEP 1: 用户(56) 发起支付, 订单号=202602070040094481, 金额=80, 等级=day
+[2026-02-07 00:40:09] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-07 00:41:22] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020700401083061&out_trade_no=202602070040094481&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=5444a0b049805099776f52729bb6d335&sign_type=MD5
+[2026-02-07 00:41:22] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020700401083061","out_trade_no":"202602070040094481","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"5444a0b049805099776f52729bb6d335","sign_type":"MD5"}
+[2026-02-07 00:41:22] STEP 4: 签名验证通过! 准备发货 Order=202602070040094481
+[2026-02-07 00:41:22] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-07 00:41:22] CORE: 开始授权 UID=56, Level=day
+[2026-02-07 00:41:31] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-07 00:41:32] CORE_OK: 授权成功 Group=1, Type=live_vip
+[2026-02-07 00:41:32] CORE_OK: 授权成功 Group=1, Type=video_vip
+[2026-02-07 00:41:32] CORE_OK: 授权成功 Group=3, Type=live_vip
+[2026-02-07 00:41:40] CORE_OK: 授权成功 Group=3, Type=video_vip
+[2026-02-07 00:41:40] CORE_OK: 授权成功 Group=4, Type=live_vip
+[2026-02-07 00:41:46] CORE_OK: 授权成功 Group=4, Type=video_vip
+[2026-02-07 00:41:51] CORE_OK: 授权成功 Group=5, Type=live_vip
+[2026-02-07 00:41:51] CORE_OK: 授权成功 Group=5, Type=video_vip
+[2026-02-07 00:41:56] CORE_OK: 授权成功 Group=6, Type=live_vip
+[2026-02-07 00:42:01] CORE_OK: 授权成功 Group=6, Type=video_vip
+[2026-02-07 00:42:01] STEP 6: 发货结果 成功
+[2026-02-07 00:43:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020700401083061&out_trade_no=202602070040094481&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=5444a0b049805099776f52729bb6d335&sign_type=MD5
+[2026-02-07 00:43:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020700401083061","out_trade_no":"202602070040094481","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"5444a0b049805099776f52729bb6d335","sign_type":"MD5"}
+[2026-02-07 00:43:01] STEP 4: 签名验证通过! 准备发货 Order=202602070040094481
+[2026-02-07 00:46:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020700401083061&out_trade_no=202602070040094481&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=5444a0b049805099776f52729bb6d335&sign_type=MD5
+[2026-02-07 00:46:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020700401083061","out_trade_no":"202602070040094481","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"5444a0b049805099776f52729bb6d335","sign_type":"MD5"}
+[2026-02-07 00:46:01] STEP 4: 签名验证通过! 准备发货 Order=202602070040094481
+[2026-02-07 00:47:59] STEP 1: 用户(57) 发起支付, 订单号=202602070047596613, 金额=80, 等级=day
+[2026-02-07 00:47:59] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-07 00:49:22] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020700480190035&out_trade_no=202602070047596613&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=ad645ad42b31b55226b4c6975a07dcd6&sign_type=MD5
+[2026-02-07 00:49:22] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020700480190035","out_trade_no":"202602070047596613","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"ad645ad42b31b55226b4c6975a07dcd6","sign_type":"MD5"}
+[2026-02-07 00:49:22] STEP 4: 签名验证通过! 准备发货 Order=202602070047596613
+[2026-02-07 00:49:22] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-07 00:49:22] CORE: 开始授权 UID=57, Level=day
+[2026-02-07 00:49:23] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-07 00:49:28] CORE_OK: 授权成功 Group=1, Type=live_vip
+[2026-02-07 00:49:36] CORE_OK: 授权成功 Group=1, Type=video_vip
+[2026-02-07 00:49:41] CORE_OK: 授权成功 Group=3, Type=live_vip
+[2026-02-07 00:49:46] CORE_OK: 授权成功 Group=3, Type=video_vip
+[2026-02-07 00:49:54] CORE_OK: 授权成功 Group=4, Type=live_vip
+[2026-02-07 00:49:54] CORE_OK: 授权成功 Group=4, Type=video_vip
+[2026-02-07 00:49:54] CORE_OK: 授权成功 Group=5, Type=live_vip
+[2026-02-07 00:50:04] CORE_OK: 授权成功 Group=5, Type=video_vip
+[2026-02-07 00:50:09] CORE_OK: 授权成功 Group=6, Type=live_vip
+[2026-02-07 00:50:19] CORE_OK: 授权成功 Group=6, Type=video_vip
+[2026-02-07 00:50:19] STEP 6: 发货结果 成功
+[2026-02-07 00:51:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020700480190035&out_trade_no=202602070047596613&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=ad645ad42b31b55226b4c6975a07dcd6&sign_type=MD5
+[2026-02-07 00:51:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020700480190035","out_trade_no":"202602070047596613","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"ad645ad42b31b55226b4c6975a07dcd6","sign_type":"MD5"}
+[2026-02-07 00:51:01] STEP 4: 签名验证通过! 准备发货 Order=202602070047596613
+[2026-02-07 00:51:19] STEP 1: 用户(57) 发起支付, 订单号=202602070051196201, 金额=80, 等级=day
+[2026-02-07 00:51:19] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-07 12:09:41] STEP 1: 用户(58) 发起支付, 订单号=202602071209415475, 金额=99, 等级=week
+[2026-02-07 12:09:41] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-07 12:11:08] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020712094258590&out_trade_no=202602071209415475&type=qqpay&name=product&money=99&trade_status=TRADE_SUCCESS&sign=76723bb79e5a551bb7007c172f3a1503&sign_type=MD5
+[2026-02-07 12:11:08] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020712094258590","out_trade_no":"202602071209415475","type":"qqpay","name":"product","money":"99","trade_status":"TRADE_SUCCESS","sign":"76723bb79e5a551bb7007c172f3a1503","sign_type":"MD5"}
+[2026-02-07 12:11:08] STEP 4: 签名验证通过! 准备发货 Order=202602071209415475
+[2026-02-07 12:11:08] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-07 12:11:08] CORE: 开始授权 UID=58, Level=week
+[2026-02-07 12:11:09] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-07 12:11:09] CORE_OK: 授权成功 Group=1, Type=live_vip
+[2026-02-07 12:11:10] CORE_OK: 授权成功 Group=1, Type=video_vip
+[2026-02-07 12:11:10] CORE_OK: 授权成功 Group=3, Type=live_vip
+[2026-02-07 12:11:11] CORE_OK: 授权成功 Group=3, Type=video_vip
+[2026-02-07 12:11:11] CORE_OK: 授权成功 Group=4, Type=live_vip
+[2026-02-07 12:11:11] CORE_OK: 授权成功 Group=4, Type=video_vip
+[2026-02-07 12:11:11] CORE_OK: 授权成功 Group=5, Type=live_vip
+[2026-02-07 12:11:16] CORE_OK: 授权成功 Group=5, Type=video_vip
+[2026-02-07 12:11:17] CORE_OK: 授权成功 Group=6, Type=live_vip
+[2026-02-07 12:11:17] CORE_OK: 授权成功 Group=6, Type=video_vip
+[2026-02-07 12:11:17] STEP 6: 发货结果 成功
+[2026-02-07 12:13:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020712094258590&out_trade_no=202602071209415475&type=qqpay&name=product&money=99&trade_status=TRADE_SUCCESS&sign=76723bb79e5a551bb7007c172f3a1503&sign_type=MD5
+[2026-02-07 12:13:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020712094258590","out_trade_no":"202602071209415475","type":"qqpay","name":"product","money":"99","trade_status":"TRADE_SUCCESS","sign":"76723bb79e5a551bb7007c172f3a1503","sign_type":"MD5"}
+[2026-02-07 12:13:01] STEP 4: 签名验证通过! 准备发货 Order=202602071209415475
+[2026-02-07 14:40:50] STEP 1: 用户(59) 发起支付, 订单号=202602071440508682, 金额=59, 等级=day
+[2026-02-07 14:40:50] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:06:03] STEP 1: 用户(62) 发起支付, 订单号=202602080106036211, 金额=5.99, 等级=day
+[2026-02-08 01:06:03] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:07:24] STEP 1: 用户(62) 发起支付, 订单号=202602080107248854, 金额=5.99, 等级=day
+[2026-02-08 01:07:24] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:07:33] STEP 1: 用户(62) 发起支付, 订单号=202602080107334044, 金额=5.99, 等级=day
+[2026-02-08 01:07:33] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:07:43] STEP 1: 用户(62) 发起支付, 订单号=202602080107435491, 金额=5.99, 等级=day
+[2026-02-08 01:07:43] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:09:25] STEP 1: 用户(62) 发起支付, 订单号=202602080109252966, 金额=10, 等级=day
+[2026-02-08 01:09:25] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 01:09:44] STEP 1: 用户(62) 发起支付, 订单号=202602080109449447, 金额=10, 等级=day
+[2026-02-08 01:09:44] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:06:00] STEP 1: 用户(62) 发起支付, 订单号=202602080606009962, 金额=70.99, 等级=month
+[2026-02-08 06:06:00] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:06:11] STEP 1: 用户(62) 发起支付, 订单号=202602080606118599, 金额=99.99, 等级=quarter
+[2026-02-08 06:06:11] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:06:18] STEP 1: 用户(62) 发起支付, 订单号=202602080606188159, 金额=10, 等级=day
+[2026-02-08 06:06:18] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:06:38] STEP 1: 用户(62) 发起支付, 订单号=202602080606384210, 金额=10, 等级=day
+[2026-02-08 06:06:38] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:06:48] STEP 1: 用户(62) 发起支付, 订单号=202602080606488414, 金额=99.99, 等级=quarter
+[2026-02-08 06:06:48] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:12:55] STEP 1: 用户(62) 发起支付, 订单号=202602080612559223, 金额=80, 等级=month
+[2026-02-08 06:12:55] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-08 06:14:20] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020806125659512&out_trade_no=202602080612559223&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=8e7b1c1cc5b7f2ffcd1b3833577270fb&sign_type=MD5
+[2026-02-08 06:14:20] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020806125659512","out_trade_no":"202602080612559223","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"8e7b1c1cc5b7f2ffcd1b3833577270fb","sign_type":"MD5"}
+[2026-02-08 06:14:20] STEP 4: 签名验证通过! 准备发货 Order=202602080612559223
+[2026-02-08 06:14:20] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-08 06:14:20] CORE: 开始授权 UID=62, Level=video_month
+[2026-02-08 06:14:25] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-08 06:14:26] CORE_ERR: 授权失败 Group=1, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:26] CORE_ERR: 授权失败 Group=1, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:36] CORE_ERR: 授权失败 Group=3, Msg=Unknown Error
+[2026-02-08 06:14:44] CORE_ERR: 授权失败 Group=3, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:51] CORE_ERR: 授权失败 Group=4, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:52] CORE_ERR: 授权失败 Group=4, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:52] CORE_ERR: 授权失败 Group=5, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:57] CORE_ERR: 授权失败 Group=5, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:14:58] CORE_ERR: 授权失败 Group=6, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:15:03] CORE_ERR: 授权失败 Group=6, Msg=VIP等级错误，只支持 day/week/month/quarter
+[2026-02-08 06:15:03] STEP 6: 发货结果 失败
+[2026-02-08 06:16:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020806125659512&out_trade_no=202602080612559223&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=8e7b1c1cc5b7f2ffcd1b3833577270fb&sign_type=MD5
+[2026-02-08 06:16:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020806125659512","out_trade_no":"202602080612559223","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"8e7b1c1cc5b7f2ffcd1b3833577270fb","sign_type":"MD5"}
+[2026-02-08 06:16:01] STEP 4: 签名验证通过! 准备发货 Order=202602080612559223
+[2026-02-09 01:04:07] STEP 1: 用户(66) 发起支付, 订单号=202602090104079320, 金额=80, 等级=month
+[2026-02-09 01:04:07] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-09 01:05:37] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026020901040840826&out_trade_no=202602090104079320&type=qqpay&name=product&money=80&trade_status=TRADE_SUCCESS&sign=c1bae0c1529962a1ae0c10ba0893bac0&sign_type=MD5
+[2026-02-09 01:05:37] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026020901040840826","out_trade_no":"202602090104079320","type":"qqpay","name":"product","money":"80","trade_status":"TRADE_SUCCESS","sign":"c1bae0c1529962a1ae0c10ba0893bac0","sign_type":"MD5"}
+[2026-02-09 01:05:37] STEP 4: 签名验证通过! 准备发货 Order=202602090104079320
+[2026-02-09 01:05:37] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-09 01:05:37] STEP 6: 视频VIP发货成功 Expire=2026-03-11 01:05:37
+[2026-02-12 00:28:20] STEP 1: 用户(31) 发起支付, 订单号=202602120028207111, 金额=59, 等级=day
+[2026-02-12 00:28:20] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 00:35:54] STEP 1: 用户(31) 发起支付, 订单号=202602120035541909, 金额=59, 等级=day
+[2026-02-12 00:35:54] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 01:49:14] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021200282361461&out_trade_no=202602120028207111&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=0f51d881694a128898900a03383736e6&sign_type=MD5
+[2026-02-12 01:49:14] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021200282361461","out_trade_no":"202602120028207111","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"0f51d881694a128898900a03383736e6","sign_type":"MD5"}
+[2026-02-12 01:49:14] STEP 4: 签名验证通过! 准备发货 Order=202602120028207111
+[2026-02-12 01:49:14] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-12 01:49:14] CORE: 开始授权 UID=31, Level=day
+[2026-02-12 01:49:20] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-12 01:49:20] CORE_ERR: 授权失败 Group=1, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:26] CORE_ERR: 授权失败 Group=1, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:26] CORE_ERR: 授权失败 Group=3, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:26] CORE_ERR: 授权失败 Group=3, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:31] CORE_ERR: 授权失败 Group=4, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:31] CORE_ERR: 授权失败 Group=4, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:37] CORE_ERR: 授权失败 Group=5, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:37] CORE_ERR: 授权失败 Group=5, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:37] CORE_ERR: 授权失败 Group=6, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:38] CORE_ERR: 授权失败 Group=6, Msg=该用户不属于您的渠道
+[2026-02-12 01:49:38] STEP 6: 直播VIP发货结果 失败
+[2026-02-12 01:51:01] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021200282361461&out_trade_no=202602120028207111&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=0f51d881694a128898900a03383736e6&sign_type=MD5
+[2026-02-12 01:51:01] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021200282361461","out_trade_no":"202602120028207111","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"0f51d881694a128898900a03383736e6","sign_type":"MD5"}
+[2026-02-12 01:51:01] STEP 4: 签名验证通过! 准备发货 Order=202602120028207111
+[2026-02-12 02:19:14] STEP 1: 用户(71) 发起支付, 订单号=202602120219141771, 金额=59, 等级=day
+[2026-02-12 02:19:14] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 02:19:41] STEP 1: 用户(71) 发起支付, 订单号=202602120219417573, 金额=59, 等级=day
+[2026-02-12 02:19:41] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 02:20:06] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021202194178378&out_trade_no=202602120219417573&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=1b4b863463a3bb416654379f79e14efb&sign_type=MD5
+[2026-02-12 02:20:06] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021202194178378","out_trade_no":"202602120219417573","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"1b4b863463a3bb416654379f79e14efb","sign_type":"MD5"}
+[2026-02-12 02:20:06] STEP 4: 签名验证通过! 准备发货 Order=202602120219417573
+[2026-02-12 02:20:06] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-12 02:20:06] CORE: 开始授权 UID=71, Level=day
+[2026-02-12 02:20:14] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-12 02:20:19] CORE_OK: 授权成功 Group=1, Type=live_vip
+[2026-02-12 02:20:26] CORE_OK: 授权成功 Group=1, Type=video_vip
+[2026-02-12 02:20:35] CORE_OK: 授权成功 Group=3, Type=live_vip
+[2026-02-12 02:20:36] CORE_OK: 授权成功 Group=3, Type=video_vip
+[2026-02-12 02:20:36] CORE_OK: 授权成功 Group=4, Type=live_vip
+[2026-02-12 02:20:45] CORE_OK: 授权成功 Group=4, Type=video_vip
+[2026-02-12 02:20:55] CORE_OK: 授权成功 Group=5, Type=live_vip
+[2026-02-12 02:20:55] CORE_OK: 授权成功 Group=5, Type=video_vip
+[2026-02-12 02:20:56] CORE_OK: 授权成功 Group=6, Type=live_vip
+[2026-02-12 02:20:56] CORE_OK: 授权成功 Group=6, Type=video_vip
+[2026-02-12 02:20:56] STEP 6: 直播VIP发货结果 成功
+[2026-02-12 02:22:02] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021202194178378&out_trade_no=202602120219417573&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=1b4b863463a3bb416654379f79e14efb&sign_type=MD5
+[2026-02-12 02:22:02] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021202194178378","out_trade_no":"202602120219417573","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"1b4b863463a3bb416654379f79e14efb","sign_type":"MD5"}
+[2026-02-12 02:22:02] STEP 4: 签名验证通过! 准备发货 Order=202602120219417573
+[2026-02-12 02:41:45] STEP 1: 用户(71) 发起支付, 订单号=202602120241454336, 金额=10, 等级=day
+[2026-02-12 02:41:45] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 02:42:24] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021202414528711&out_trade_no=202602120241454336&type=alipay&name=product&money=10&trade_status=TRADE_SUCCESS&sign=865429ea627ae43ec960afed7d5ff20a&sign_type=MD5
+[2026-02-12 02:42:24] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021202414528711","out_trade_no":"202602120241454336","type":"alipay","name":"product","money":"10","trade_status":"TRADE_SUCCESS","sign":"865429ea627ae43ec960afed7d5ff20a","sign_type":"MD5"}
+[2026-02-12 02:42:24] STEP 4: 签名验证通过! 准备发货 Order=202602120241454336
+[2026-02-12 02:42:24] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-12 02:42:24] STEP 6: 视频VIP发货成功 Expire=2026-02-13 02:42:24
+[2026-02-12 02:42:45] STEP 1: 用户(71) 发起支付, 订单号=202602120242457601, 金额=10, 等级=day
+[2026-02-12 02:42:45] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 13:30:39] STEP 1: 用户(31) 发起支付, 订单号=202602121330395922, 金额=59, 等级=day
+[2026-02-12 13:30:39] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 13:31:06] STEP 1: 用户(31) 发起支付, 订单号=202602121331064975, 金额=59, 等级=day
+[2026-02-12 13:31:06] STEP 2: 生成网关链接, NotifyUrl=https://www.caobizy.com/epay_notify.php
+[2026-02-12 13:31:36] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021213310631181&out_trade_no=202602121331064975&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=35f56121a2565e4491eb81960f73c554&sign_type=MD5
+[2026-02-12 13:31:36] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021213310631181","out_trade_no":"202602121331064975","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"35f56121a2565e4491eb81960f73c554","sign_type":"MD5"}
+[2026-02-12 13:31:36] STEP 4: 签名验证通过! 准备发货 Order=202602121331064975
+[2026-02-12 13:31:36] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-12 13:31:36] CORE: 开始授权 UID=31, Level=day
+[2026-02-12 13:31:45] CORE: 目标设备组 IDs=[1,3,4,5,6]
+[2026-02-12 13:31:50] CORE_ERR: 授权失败 Group=1, Msg=该用户不属于您的渠道
+[2026-02-12 13:31:51] CORE_ERR: 授权失败 Group=1, Msg=该用户不属于您的渠道
+[2026-02-12 13:31:56] CORE_ERR: 授权失败 Group=3, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:04] CORE_ERR: 授权失败 Group=3, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:04] CORE_ERR: 授权失败 Group=4, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:04] CORE_ERR: 授权失败 Group=4, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:12] CORE_ERR: 授权失败 Group=5, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:17] CORE_ERR: 授权失败 Group=5, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:25] CORE_ERR: 授权失败 Group=6, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:35] CORE_ERR: 授权失败 Group=6, Msg=该用户不属于您的渠道
+[2026-02-12 13:32:35] STEP 6: 直播VIP发货结果 失败
+[2026-02-12 13:33:02] DEBUG_TOP: 收到请求 IP=27.0.232.46 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026021213310631181&out_trade_no=202602121331064975&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=35f56121a2565e4491eb81960f73c554&sign_type=MD5
+[2026-02-12 13:33:02] STEP 3: 收到回调 IP=27.0.232.46, Data={"pid":"1047","trade_no":"2026021213310631181","out_trade_no":"202602121331064975","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"35f56121a2565e4491eb81960f73c554","sign_type":"MD5"}
+[2026-02-12 13:33:02] STEP 4: 签名验证通过! 准备发货 Order=202602121331064975
+[2026-02-23 22:46:13] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022322454733972&out_trade_no=202602232245467880&type=alipay&name=product&money=10&trade_status=TRADE_SUCCESS&sign=1aa49f6ec6540c8cfb54c6051c11f890&sign_type=MD5
+[2026-02-23 22:46:13] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022322454733972","out_trade_no":"202602232245467880","type":"alipay","name":"product","money":"10","trade_status":"TRADE_SUCCESS","sign":"1aa49f6ec6540c8cfb54c6051c11f890","sign_type":"MD5"}
+[2026-02-23 22:46:13] STEP 4: 签名验证通过! 准备发货 Order=202602232245467880
+[2026-02-23 22:46:13] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-23 22:46:13] STEP 6: 视频VIP发货成功 Expire=2026-02-24 22:46:13
+[2026-02-25 02:08:04] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022502052456396&out_trade_no=202602250205231797&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=e359a14640c2cdeaedf549931abdf0f1&sign_type=MD5
+[2026-02-25 02:08:04] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022502052456396","out_trade_no":"202602250205231797","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"e359a14640c2cdeaedf549931abdf0f1","sign_type":"MD5"}
+[2026-02-25 02:08:04] STEP 4: 签名验证通过! 准备发货 Order=202602250205231797
+[2026-02-25 02:08:04] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-25 02:08:44] STEP 6: 直播VIP发货结果 成功
+[2026-02-25 02:10:01] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022502052456396&out_trade_no=202602250205231797&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=e359a14640c2cdeaedf549931abdf0f1&sign_type=MD5
+[2026-02-25 02:10:01] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022502052456396","out_trade_no":"202602250205231797","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"e359a14640c2cdeaedf549931abdf0f1","sign_type":"MD5"}
+[2026-02-25 02:10:01] STEP 4: 签名验证通过! 准备发货 Order=202602250205231797
+[2026-02-25 22:13:06] DEBUG_TOP: 收到请求 IP=222.167.33.32 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022521144374775&out_trade_no=202602252114429267&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=4efbfdde080435d74cc25c53ab725555&sign_type=MD5
+[2026-02-25 22:13:06] STEP 3: 收到回调 IP=222.167.33.32, Data={"pid":"1047","trade_no":"2026022521144374775","out_trade_no":"202602252114429267","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"4efbfdde080435d74cc25c53ab725555","sign_type":"MD5"}
+[2026-02-25 22:13:06] STEP 4: 签名验证通过! 准备发货 Order=202602252114429267
+[2026-02-25 23:15:47] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523150136382&out_trade_no=202602252315001656&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=f60286ca5f30cac35f03b89485498774&sign_type=MD5
+[2026-02-25 23:15:47] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523150136382","out_trade_no":"202602252315001656","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"f60286ca5f30cac35f03b89485498774","sign_type":"MD5"}
+[2026-02-25 23:15:47] STEP 4: 签名验证通过! 准备发货 Order=202602252315001656
+[2026-02-25 23:15:47] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-25 23:16:21] STEP 6: 直播VIP发货结果 失败
+[2026-02-25 23:17:02] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523150136382&out_trade_no=202602252315001656&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=f60286ca5f30cac35f03b89485498774&sign_type=MD5
+[2026-02-25 23:17:02] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523150136382","out_trade_no":"202602252315001656","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"f60286ca5f30cac35f03b89485498774","sign_type":"MD5"}
+[2026-02-25 23:17:02] STEP 4: 签名验证通过! 准备发货 Order=202602252315001656
+[2026-02-25 23:28:26] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523275914756&out_trade_no=202602252327585505&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=e77741b7d6d8f41b552cabe07ec47335&sign_type=MD5
+[2026-02-25 23:28:26] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523275914756","out_trade_no":"202602252327585505","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"e77741b7d6d8f41b552cabe07ec47335","sign_type":"MD5"}
+[2026-02-25 23:28:26] STEP 4: 签名验证通过! 准备发货 Order=202602252327585505
+[2026-02-25 23:28:26] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-25 23:29:17] STEP 6: 直播VIP发货结果 失败
+[2026-02-25 23:30:02] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523275914756&out_trade_no=202602252327585505&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=e77741b7d6d8f41b552cabe07ec47335&sign_type=MD5
+[2026-02-25 23:30:02] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523275914756","out_trade_no":"202602252327585505","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"e77741b7d6d8f41b552cabe07ec47335","sign_type":"MD5"}
+[2026-02-25 23:30:02] STEP 4: 签名验证通过! 准备发货 Order=202602252327585505
+[2026-02-25 23:37:23] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523370464412&out_trade_no=202602252337032944&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=1b06cf6f35b3d5220733a9eec20bd6c5&sign_type=MD5
+[2026-02-25 23:37:23] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523370464412","out_trade_no":"202602252337032944","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"1b06cf6f35b3d5220733a9eec20bd6c5","sign_type":"MD5"}
+[2026-02-25 23:37:23] STEP 4: 签名验证通过! 准备发货 Order=202602252337032944
+[2026-02-25 23:37:23] STEP 5: 本地订单状态已更新为支付成功
+[2026-02-25 23:38:15] STEP 6: 直播VIP发货结果 成功
+[2026-02-25 23:39:01] DEBUG_TOP: 收到请求 IP=103.75.117.134 Method=GET URI=/epay_notify.php?pid=1047&trade_no=2026022523370464412&out_trade_no=202602252337032944&type=alipay&name=product&money=59&trade_status=TRADE_SUCCESS&sign=1b06cf6f35b3d5220733a9eec20bd6c5&sign_type=MD5
+[2026-02-25 23:39:01] STEP 3: 收到回调 IP=103.75.117.134, Data={"pid":"1047","trade_no":"2026022523370464412","out_trade_no":"202602252337032944","type":"alipay","name":"product","money":"59","trade_status":"TRADE_SUCCESS","sign":"1b06cf6f35b3d5220733a9eec20bd6c5","sign_type":"MD5"}
+[2026-02-25 23:39:01] STEP 4: 签名验证通过! 准备发货 Order=202602252337032944
